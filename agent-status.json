@@ -1,0 +1,57 @@
+{
+  "updated": "2026-12-25T10:44:58.485753+00:00",
+  "results": [
+    {
+      "agent": "Technology",
+      "status": "ok",
+      "items": [
+        {
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Why new US chip controls will be all but impossible to enforce",
+          "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Why TV prices are beating inflation",
+          "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "agent": "Science",
+      "status": "ok",
+      "items": [
+        {
+          "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+          "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "DR Congo floods kill at least 115 in Kinshasa",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+          "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+          "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ]
+}
