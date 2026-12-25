@@ -1,1 +1,17 @@
-{"name":"JARVIS ZERO","short_name":"JARVIS","start_url":"./","scope":"./","display":"standalone","background_color":"#030b16","theme_color":"#030b16","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{
+  "name": "JARVIS ZERO",
+  "short_name": "JARVIS",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#030b16",
+  "theme_color": "#030b16",
+  "icons": [
+    {
+      "src": "2E8DB4C1-4060-4664-BCE5-FF71AEC4D582.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
