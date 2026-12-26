@@ -1,10 +1,14 @@
 {
-  "updated": "2026-12-25T20:36:52.581883+00:00",
+  "updated": "2026-12-26T19:26:51.909060+00:00",
   "results": [
     {
       "agent": "Technology",
       "status": "ok",
       "items": [
+        {
+          "title": "German voice actors who fear being dubbed out of existence by AI",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "China warns of global economic chaos over US chip law",
           "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
@@ -20,10 +24,6 @@
         {
           "title": "Anthropic's internal AI agents could cheat safety controls, report says",
           "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Why new US chip controls will be all but impossible to enforce",
-          "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -32,7 +32,7 @@
       "status": "ok",
       "items": [
         {
-          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "title": "US storm continues to disrupt holiday travel ",
           "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
         },
         {
