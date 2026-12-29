@@ -1,10 +1,18 @@
 {
-  "updated": "2026-12-27T19:51:12.208398+00:00",
+  "updated": "2026-12-29T00:13:47.258003+00:00",
   "results": [
     {
       "agent": "Technology",
       "status": "ok",
       "items": [
+        {
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Indian courts have more than 50 million pending cases - can AI help?",
+          "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "German voice actors who fear being dubbed out of existence by AI",
           "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
@@ -16,14 +24,6 @@
         {
           "title": "Sale of Meta smart glasses banned in Netherlands",
           "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -31,6 +31,10 @@
       "agent": "Science",
       "status": "ok",
       "items": [
+        {
+          "title": "'Fireball' meteor shower to end the year and start 2027",
+          "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "US northeast braces for another powerful winter storm ",
           "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
@@ -46,10 +50,6 @@
         {
           "title": "US storm continues to disrupt holiday travel ",
           "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-          "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
