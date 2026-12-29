@@ -1,10 +1,14 @@
 {
-  "updated": "2026-12-29T00:13:47.258003+00:00",
+  "updated": "2026-12-29T21:51:16.028911+00:00",
   "results": [
     {
       "agent": "Technology",
       "status": "ok",
       "items": [
+        {
+          "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
           "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
@@ -20,10 +24,6 @@
         {
           "title": "China warns of global economic chaos over US chip law",
           "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -32,24 +32,24 @@
       "status": "ok",
       "items": [
         {
+          "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Flooding and power outages as storms hit US coasts",
+          "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Cushendun teenager joins project to save hometown coastline",
+          "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "'Fireball' meteor shower to end the year and start 2027",
           "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "US northeast braces for another powerful winter storm ",
           "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Can putting away digital screens make for a happier life?",
-          "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "US storm continues to disrupt holiday travel ",
-          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
