@@ -1,10 +1,22 @@
 {
-  "updated": "2026-12-29T21:51:16.028911+00:00",
+  "updated": "2026-12-30T21:28:03.698395+00:00",
   "results": [
     {
       "agent": "Technology",
       "status": "ok",
       "items": [
+        {
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
           "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
@@ -12,18 +24,6 @@
         {
           "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
           "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Indian courts have more than 50 million pending cases - can AI help?",
-          "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "German voice actors who fear being dubbed out of existence by AI",
-          "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "China warns of global economic chaos over US chip law",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -32,24 +32,24 @@
       "status": "ok",
       "items": [
         {
-          "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+          "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
           "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "How raising cows taught city school kids about their food",
+          "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "'The space mission that's kept me awake at night'",
+          "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Flooding and power outages as storms hit US coasts",
           "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Cushendun teenager joins project to save hometown coastline",
-          "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "'Fireball' meteor shower to end the year and start 2027",
-          "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "US northeast braces for another powerful winter storm ",
-          "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
