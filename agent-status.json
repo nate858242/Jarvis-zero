@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:26:36.816830+00:00",
+  "updated": "2027-01-01T21:43:36.985098+00:00",
   "results": [
     {
       "agent": "Technology",
@@ -32,24 +32,24 @@
       "status": "ok",
       "items": [
         {
-          "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
-          "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss"
+          "title": "Rose Bowl halted as tornado and heavy rain targets Los Angeles area",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "California's Rose Parade postponed for first time ever over relentless storm",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+          "title": "Storm Eric brings snow and ice for parts of the UK",
+          "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Kashmir avalanches kill at least 72 people",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
           "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-          "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Yellow weather warning for icy surfaces across NI on NYE",
-          "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss"
+          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
